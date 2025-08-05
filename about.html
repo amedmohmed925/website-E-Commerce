@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر الكتروني - عن المتجر</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/animations.css">
+    <link rel="stylesheet" href="styles/responsive.css">
+</head>
+<body>
+    <!-- خلفية متحركة -->
+    <div class="animated-bg" id="animatedBg">
+        <canvas id="rainCanvas"></canvas>
+        <canvas id="fireCanvas"></canvas>
+    </div>
+
+    <!-- شريط التنقل -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-shopping-bag"></i>
+                <span>متجرنا</span>
+            </div>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">
+                        <i class="fas fa-home"></i>
+                        الرئيسية
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="products.html" class="nav-link">
+                        <i class="fas fa-box"></i>
+                        المنتجات
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link active">
+                        <i class="fas fa-info-circle"></i>
+                        عن المتجر
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">
+                        <i class="fas fa-phone"></i>
+                        التواصل
+                    </a>
+                </li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="cart-btn" id="cartBtn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- القسم الرئيسي -->
+    <main>
+        <!-- عنوان الصفحة -->
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title animate-text">عن متجرنا</h1>
+                <p class="page-subtitle animate-text">تعرف على قصتنا ورؤيتنا</p>
+            </div>
+        </section>
+
+        <!-- قسم القصة -->
+        <section class="about-story">
+            <div class="container">
+                <div class="story-content">
+                    <div class="story-text animate-text">
+                        <h2>قصتنا</h2>
+                        <p>بدأت قصة متجرنا في عام 2020 برؤية بسيطة: تقديم أفضل المنتجات بجودة عالية وأسعار منافسة. لقد نمونا من متجر صغير إلى واحد من أكبر المتاجر الإلكترونية في المنطقة.</p>
+                        <p>نحن نؤمن بأن التسوق يجب أن يكون تجربة ممتعة وسهلة، لذلك نعمل باستمرار على تحسين خدماتنا وتوسيع مجموعة منتجاتنا لتلبية احتياجات عملائنا المتنوعة.</p>
+                    </div>
+                    <div class="story-image animate-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-store"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الرؤية والرسالة -->
+        <section class="vision-mission">
+            <div class="container">
+                <div class="vm-grid">
+                    <div class="vm-card animate-card">
+                        <div class="vm-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3>رؤيتنا</h3>
+                        <p>أن نكون المتجر الإلكتروني الرائد في تقديم أفضل تجربة تسوق رقمية في المنطقة</p>
+                    </div>
+                    <div class="vm-card animate-card">
+                        <div class="vm-icon">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h3>رسالتنا</h3>
+                        <p>نسعى لتقديم منتجات عالية الجودة بأسعار تنافسية مع خدمة عملاء استثنائية</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم القيم -->
+        <section class="values-section">
+            <div class="container">
+                <h2 class="section-title">قيمنا</h2>
+                <div class="values-grid">
+                    <div class="value-card animate-card">
+                        <div class="value-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h3>الثقة</h3>
+                        <p>نبني علاقات طويلة الأمد مع عملائنا من خلال الشفافية والصدق</p>
+                    </div>
+                    <div class="value-card animate-card">
+                        <div class="value-icon">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <h3>الجودة</h3>
+                        <p>نختار منتجاتنا بعناية فائقة لضمان أعلى معايير الجودة</p>
+                    </div>
+                    <div class="value-card animate-card">
+                        <div class="value-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h3>الابتكار</h3>
+                        <p>نسعى باستمرار لتطوير خدماتنا واستخدام أحدث التقنيات</p>
+                    </div>
+                    <div class="value-card animate-card">
+                        <div class="value-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>رضا العملاء</h3>
+                        <p>رضا عملائنا هو أولويتنا الأولى في كل ما نقوم به</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الأرقام -->
+        <section class="stats-section">
+            <div class="container">
+                <h2 class="section-title">إنجازاتنا بالأرقام</h2>
+                <div class="stats-grid">
+                    <div class="stat-card animate-counter">
+                        <div class="stat-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="stat-number" data-target="50000">0</div>
+                        <div class="stat-label">عميل سعيد</div>
+                    </div>
+                    <div class="stat-card animate-counter">
+                        <div class="stat-icon">
+                            <i class="fas fa-box"></i>
+                        </div>
+                        <div class="stat-number" data-target="10000">0</div>
+                        <div class="stat-label">منتج متنوع</div>
+                    </div>
+                    <div class="stat-card animate-counter">
+                        <div class="stat-icon">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <div class="stat-number" data-target="100000">0</div>
+                        <div class="stat-label">طلب مكتمل</div>
+                    </div>
+                    <div class="stat-card animate-counter">
+                        <div class="stat-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="stat-number" data-target="4.9">0</div>
+                        <div class="stat-label">تقييم العملاء</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الفريق -->
+        <section class="team-section">
+            <div class="container">
+                <h2 class="section-title">فريق العمل</h2>
+                <div class="team-grid">
+                    <div class="team-card animate-card">
+                        <div class="team-image">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <h3>أحمد محمد</h3>
+                        <p class="team-role">المدير التنفيذي</p>
+                        <div class="team-social">
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-card animate-card">
+                        <div class="team-image">
+                            <i class="fas fa-user-graduate"></i>
+                        </div>
+                        <h3>سارة أحمد</h3>
+                        <p class="team-role">مديرة التسويق</p>
+                        <div class="team-social">
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-card animate-card">
+                        <div class="team-image">
+                            <i class="fas fa-user-cog"></i>
+                        </div>
+                        <h3>خالد علي</h3>
+                        <p class="team-role">مدير التقنية</p>
+                        <div class="team-social">
+                            <a href="#"><i class="fab fa-github"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- تذييل الصفحة -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>متجرنا</h3>
+                    <p>متجر إلكتروني رائد يقدم أفضل المنتجات بجودة عالية وأسعار منافسة</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="products.html">المنتجات</a></li>
+                        <li><a href="about.html">عن المتجر</a></li>
+                        <li><a href="contact.html">التواصل</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>تواصل معنا</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> +966 12 345 6789</p>
+                        <p><i class="fas fa-envelope"></i> info@ourstore.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> الرياض، المملكة العربية السعودية</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 متجرنا. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- عربة التسوق المنبثقة -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h3>عربة التسوق</h3>
+                <button class="close-cart" id="closeCart">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <p class="empty-cart">عربة التسوق فارغة</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>المجموع: <span id="cartTotal">0 ريال</span></span>
+                </div>
+                <button class="btn btn-primary checkout-btn">إتمام الشراء</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/animations.js"></script>
+    <script src="scripts/cart.js"></script>
+    <script src="scripts/about.js"></script>
+</body>
+</html>

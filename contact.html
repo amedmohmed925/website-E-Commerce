@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر الكتروني - التواصل</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/animations.css">
+    <link rel="stylesheet" href="styles/responsive.css">
+</head>
+<body>
+    <!-- خلفية متحركة -->
+    <div class="animated-bg" id="animatedBg">
+        <canvas id="rainCanvas"></canvas>
+        <canvas id="fireCanvas"></canvas>
+    </div>
+
+    <!-- شريط التنقل -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-shopping-bag"></i>
+                <span>متجرنا</span>
+            </div>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">
+                        <i class="fas fa-home"></i>
+                        الرئيسية
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="products.html" class="nav-link">
+                        <i class="fas fa-box"></i>
+                        المنتجات
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">
+                        <i class="fas fa-info-circle"></i>
+                        عن المتجر
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link active">
+                        <i class="fas fa-phone"></i>
+                        التواصل
+                    </a>
+                </li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="cart-btn" id="cartBtn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- القسم الرئيسي -->
+    <main>
+        <!-- عنوان الصفحة -->
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title animate-text">تواصل معنا</h1>
+                <p class="page-subtitle animate-text">نحن هنا لمساعدتك في أي وقت</p>
+            </div>
+        </section>
+
+        <!-- قسم معلومات التواصل -->
+        <section class="contact-info-section">
+            <div class="container">
+                <div class="contact-info-grid">
+                    <div class="contact-card animate-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>اتصل بنا</h3>
+                        <p>+966 12 345 6789</p>
+                        <p>+966 50 123 4567</p>
+                    </div>
+                    <div class="contact-card animate-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>راسلنا</h3>
+                        <p>info@ourstore.com</p>
+                        <p>support@ourstore.com</p>
+                    </div>
+                    <div class="contact-card animate-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>زرنا</h3>
+                        <p>الرياض، حي الملك فهد</p>
+                        <p>المملكة العربية السعودية</p>
+                    </div>
+                    <div class="contact-card animate-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3>ساعات العمل</h3>
+                        <p>السبت - الخميس: 9 ص - 10 م</p>
+                        <p>الجمعة: 2 م - 10 م</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم نموذج التواصل -->
+        <section class="contact-form-section">
+            <div class="container">
+                <div class="contact-content">
+                    <div class="form-container animate-form">
+                        <h2>أرسل لنا رسالة</h2>
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="firstName">الاسم الأول</label>
+                                    <input type="text" id="firstName" name="firstName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="lastName">الاسم الأخير</label>
+                                    <input type="text" id="lastName" name="lastName" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">البريد الإلكتروني</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">رقم الهاتف</label>
+                                    <input type="tel" id="phone" name="phone">
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">الموضوع</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">اختر الموضوع</option>
+                                    <option value="general">استفسار عام</option>
+                                    <option value="order">استفسار عن طلب</option>
+                                    <option value="complaint">شكوى</option>
+                                    <option value="suggestion">اقتراح</option>
+                                    <option value="technical">مشكلة تقنية</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">الرسالة</label>
+                                <textarea id="message" name="message" rows="6" required placeholder="اكتب رسالتك هنا..."></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary submit-btn">
+                                <i class="fas fa-paper-plane"></i>
+                                إرسال الرسالة
+                            </button>
+                        </form>
+                    </div>
+                    
+                    <div class="contact-image animate-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-comments"></i>
+                            <h3>نحن في الخدمة</h3>
+                            <p>فريقنا جاهز للإجابة على جميع استفساراتك</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الأسئلة الشائعة -->
+        <section class="faq-section">
+            <div class="container">
+                <h2 class="section-title">الأسئلة الشائعة</h2>
+                <div class="faq-container">
+                    <div class="faq-item animate-card">
+                        <div class="faq-question" data-faq="1">
+                            <h3>كيف يمكنني تتبع طلبي؟</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer" id="faq-1">
+                            <p>يمكنك تتبع طلبك من خلال رقم الطلب الذي تم إرساله إليك عبر البريد الإلكتروني، أو من خلال حسابك الشخصي في الموقع.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item animate-card">
+                        <div class="faq-question" data-faq="2">
+                            <h3>ما هي مدة الشحن؟</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer" id="faq-2">
+                            <p>مدة الشحن تتراوح بين 2-5 أيام عمل داخل المملكة، و 7-14 يوم عمل للشحن الدولي.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item animate-card">
+                        <div class="faq-question" data-faq="3">
+                            <h3>هل يمكنني إرجاع المنتج؟</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer" id="faq-3">
+                            <p>نعم، يمكنك إرجاع المنتج خلال 30 يوم من تاريخ الاستلام بشرط أن يكون في حالته الأصلية.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item animate-card">
+                        <div class="faq-question" data-faq="4">
+                            <h3>ما هي طرق الدفع المتاحة؟</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer" id="faq-4">
+                            <p>نقبل جميع بطاقات الائتمان والخصم، والدفع عند الاستلام، وطرق الدفع الرقمية مثل آبل باي وجوجل باي.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الخريطة -->
+        <section class="map-section">
+            <div class="container">
+                <h2 class="section-title">موقعنا</h2>
+                <div class="map-container">
+                    <div class="map-placeholder">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <p>خريطة الموقع</p>
+                        <small>الرياض، المملكة العربية السعودية</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- تذييل الصفحة -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>متجرنا</h3>
+                    <p>متجر إلكتروني رائد يقدم أفضل المنتجات بجودة عالية وأسعار منافسة</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="products.html">المنتجات</a></li>
+                        <li><a href="about.html">عن المتجر</a></li>
+                        <li><a href="contact.html">التواصل</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>تواصل معنا</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> +966 12 345 6789</p>
+                        <p><i class="fas fa-envelope"></i> info@ourstore.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> الرياض، المملكة العربية السعودية</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 متجرنا. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- عربة التسوق المنبثقة -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h3>عربة التسوق</h3>
+                <button class="close-cart" id="closeCart">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <p class="empty-cart">عربة التسوق فارغة</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>المجموع: <span id="cartTotal">0 ريال</span></span>
+                </div>
+                <button class="btn btn-primary checkout-btn">إتمام الشراء</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- نافذة تأكيد الإرسال -->
+    <div class="success-modal" id="successModal">
+        <div class="success-content">
+            <div class="success-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h3>تم الإرسال بنجاح!</h3>
+            <p>شكراً لك، سنقوم بالرد عليك في أقرب وقت ممكن</p>
+            <button class="btn btn-primary" id="closeSuccess">حسناً</button>
+        </div>
+    </div>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/animations.js"></script>
+    <script src="scripts/cart.js"></script>
+    <script src="scripts/contact.js"></script>
+</body>
+</html>
